@@ -1,6 +1,7 @@
 ## 公式サイトの変更検知
 
-変更検知なし（または初回実行）。
+- urawa: https://www.urawa-reds.co.jp/ (schedule-related links changed; 44 links)
+- hachinohe: https://vanraure.net/ (schedule-related links changed; 4 links)
 
 ## 取得エラー
 
