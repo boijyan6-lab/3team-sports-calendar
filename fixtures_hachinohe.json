@@ -9,5 +9,181 @@
     "ha": "A",
     "watch": "ＤＡＺＮ／山形放送",
     "venue": "ＮＤスタ"
+  },
+  {
+    "date": "2027-02-20",
+    "time": "14:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第２３節第１日",
+    "opp": "湘南",
+    "ha": "A",
+    "watch": "ＤＡＺＮ",
+    "venue": "レモンＳ"
+  },
+  {
+    "date": "2027-02-27",
+    "time": "14:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第２４節第１日",
+    "opp": "札幌",
+    "ha": "A",
+    "watch": "ＤＡＺＮ",
+    "venue": "プレド"
+  },
+  {
+    "date": "2027-03-07",
+    "time": "13:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第２５節第２日",
+    "opp": "今治",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-03-13",
+    "time": "14:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第２６節第１日",
+    "opp": "仙台",
+    "ha": "A",
+    "watch": "ＤＡＺＮ／ＮＨＫ仙台／ＮＨＫ青森",
+    "venue": "ユアスタ"
+  },
+  {
+    "date": "2027-03-17",
+    "time": "18:30",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第２７節第１日",
+    "opp": "栃木Ｃ",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-03-21",
+    "time": "13:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第２８節第２日",
+    "opp": "甲府",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-03-28",
+    "time": "13:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第２９節第２日",
+    "opp": "大分",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-04-04",
+    "time": "14:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３０節第２日",
+    "opp": "富山",
+    "ha": "A",
+    "watch": "ＤＡＺＮ",
+    "venue": "富山"
+  },
+  {
+    "date": "2027-04-11",
+    "time": "13:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３１節第２日",
+    "opp": "大宮",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-04-18",
+    "time": "13:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３２節第２日",
+    "opp": "鳥栖",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-04-24",
+    "time": "14:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３３節第１日",
+    "opp": "宮崎",
+    "ha": "A",
+    "watch": "ＤＡＺＮ",
+    "venue": "いちご"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "14:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３４節第１日",
+    "opp": "秋田",
+    "ha": "A",
+    "watch": "ＤＡＺＮ／ＮＨＫ青森",
+    "venue": "ソユスタ"
+  },
+  {
+    "date": "2027-05-04",
+    "time": "13:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３５節第２日",
+    "opp": "磐田",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-05-09",
+    "time": "15:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３６節第１日",
+    "opp": "いわき",
+    "ha": "A",
+    "watch": "ＤＡＺＮ",
+    "venue": "ハワスタ"
+  },
+  {
+    "date": "2027-05-16",
+    "time": "13:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３７節第２日",
+    "opp": "徳島",
+    "ha": "H",
+    "watch": "ＤＡＺＮ",
+    "venue": "プラスタ"
+  },
+  {
+    "date": "2027-05-23",
+    "time": "14:00",
+    "team": "hachinohe",
+    "teamLabel": "八戸",
+    "comp": "Ｊ２ 第３８節第１日",
+    "opp": "新潟",
+    "ha": "A",
+    "watch": "ＤＡＺＮ",
+    "venue": "デンカＳ"
   }
 ]
