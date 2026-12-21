@@ -1,9 +1,9 @@
 ## 公式サイトの変更検知
 
-- urawa: https://www.urawa-reds.co.jp/ (schedule-related links changed; 39 links)
+変更検知なし（または初回実行）。
 
 ## 取得エラー
 
-なし
+- yakult: HTTPError: HTTP Error 406: Not Acceptable
 
 **注意:** これは公式サイトのリンク変更検知であり、試合日程の自動更新ではありません。
