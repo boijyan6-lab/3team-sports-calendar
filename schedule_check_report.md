@@ -4,6 +4,6 @@
 
 ## 取得エラー
 
-- yakult: HTTPError: HTTP Error 406: Not Acceptable
+なし
 
 **注意:** これは公式サイトのリンク変更検知であり、試合日程の自動更新ではありません。
